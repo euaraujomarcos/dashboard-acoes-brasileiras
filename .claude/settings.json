@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"/c/Users/mvas_/OneDrive/Documents/Claude-ai\" && git add -A && (git diff --cached --quiet || (git commit -m \"auto-sync: $(date '+%Y-%m-%d %H:%M:%S')\" && git push origin master)) 2>/dev/null || true",
+            "statusMessage": "Sincronizando com GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}

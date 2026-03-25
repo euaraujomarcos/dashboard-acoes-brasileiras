@@ -26,3 +26,10 @@ Single-file Streamlit app (`app.py`) with this flow:
 - Requires Python 3.10+ and internet access for live stock data
 - Currency is BRL (R$); tickers use `.SA` suffix for B3 (Brazilian exchange)
 - Dependencies: streamlit, yfinance, plotly, pandas
+
+## GitHub & Auto-sync
+
+- **Repositório:** https://github.com/euaraujomarcos/dashboard-acoes-brasileiras
+- **Auto-sync:** configurado via hook `Stop` em `.claude/settings.json`. Após cada resposta do Claude que modifica arquivos, o hook executa automaticamente `git add -A`, cria um commit com timestamp e faz `git push origin master`.
+- **GitHub CLI:** instalado em `C:\Program Files\GitHub CLI\gh.exe`, autenticado como `euaraujomarcos`.
+- Para sincronizar manualmente: `cd` para o diretório do projeto e execute `git add -A && git commit -m "mensagem" && git push origin master`.
